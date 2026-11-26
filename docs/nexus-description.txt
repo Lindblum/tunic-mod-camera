@@ -1,0 +1,36 @@
+[size=4][b]Description[/b][/size]
+[color=#D4D4D8]Mod for TUNIC. Adds orbit, chase and 1st person camera modes and half side-by-side stereo 3D.[/color]
+
+[size=4][b]Features[/b][/size]
+[color=#D4D4D8][list]
+[*][b]Camera modes:[/b] tap [b]R3[/b] (or [b]F5[/b]) to cycle [b]Default > 3rd Person Orbit > 3rd Person Chase > 1st Person[/b].
+[*][b]Default:[/b] the game's original camera.
+[*][b]Orbit:[/b] turn the camera freely around the fox with the right stick (or hold the right mouse button and move the mouse).
+[*][b]Chase:[/b] like Orbit, but the camera swings back behind the fox when you stop steering it.
+[*][b]1st Person:[/b] look out from the fox's head.
+[*]Hold [b]Focus[/b] with nothing to target and the camera turns to face where the fox faces.
+[*]Switching modes glides the camera over 1 second, including to and from the game's orthographic view. Cutscenes still use the game's camera.
+[*][b]3D (half SBS):[/b] toggle in [b]Options > Graphics[/b] or with [b]F6[/b]. Both eyes are full renders, with all of the game's screen effects. The HUD, menus, instruction manual and title screen appear in both halves.
+[*][b]Fixes for the new angles:[/b] black fog planes, the see-through-walls silhouette and depth of field, which are tuned for the fixed default camera, are switched off in the custom modes.
+[/list][/color]
+
+[size=4][b]Requirements[/b][/size]
+[color=#D4D4D8][url=https://builds.bepinex.dev/projects/bepinex_be/572/BepInEx_UnityIL2CPP_x64_9c2b17f_6.0.0-be.572.zip]BepInEx 6.0.0-be.572 (Unity IL2CPP x64)[/url]. It's included in the [b]with-BepInEx[/b] download, so you don't need to get it separately. It must be this exact build: newer BepInEx 6 builds changed how IL2CPP mods load, and this mod won't load on them.[/color]
+
+[size=4][b]Installation[/b][/size]
+[color=#D4D4D8][list=1]
+[*]Download the [b]with-BepInEx[/b] file. If you already have BepInEx 6.0.0-be.572, download the mod-only file instead.
+[*]Extract it into the game folder, the one with [b]Tunic.exe[/b]. On Steam: right-click the game > [b]Manage[/b] > [b]Browse local files[/b].
+[*]Start the game. The first launch takes a minute or two and needs an internet connection, while BepInEx downloads some Unity files and prepares the game's code. It can look frozen; let it finish. Later launches are normal speed.
+[*]Tap [b]R3[/b] (or [b]F5[/b]) to switch camera.
+[/list]
+To update, extract the new mod-only file over the old one. Your settings are kept.[/color]
+
+[size=4][b]Settings[/b][/size]
+[color=#D4D4D8]Settings are in [b]BepInEx\config\tunic.camera.modes.cfg[/b]. They cover which modes R3 cycles through, look speed, mouse sensitivity, invert Y, camera collision, transition time, distance and field of view per mode, and 3D eye separation. Set [b]TakeOverR3[/b] to false to keep R3 for the game's Toggle Focus.[/color]
+
+[size=4][b]Uninstall[/b][/size]
+[color=#D4D4D8]Delete [b]BepInEx\plugins\TunicCamera[/b]. To remove BepInEx too, delete [b]winhttp.dll[/b], [b]doorstop_config.ini[/b], [b]changelog.txt[/b], and the [b]BepInEx[/b] and [b]mono[/b] folders.[/color]
+
+[size=4][b]Source[/b][/size]
+[color=#D4D4D8][url=https://github.com/Lindblum/tunic-mod-camera]github.com/Lindblum/tunic-mod-camera[/url][/color]
